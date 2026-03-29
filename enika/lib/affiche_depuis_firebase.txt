@@ -1,0 +1,30 @@
+//------------------------------------------------------------
+// pour afficher les informations depuis firebases
+//------------------------------------------------------------
+
+Center(
+	child: StreamBuilder(
+stream: FirebaseFirestore.instance.collection('userCollection').snapshots(), // snapshots() permet de recuperer un ensemble de flux depuis firebase
+builder: (BuidlContext content,AsyncSnapshot<QuerySnapshot> snapshot){
+	if (snapshot.connectionState == ConnectionState.waiting) {
+		return CircularProgressIndicator();
+	}
+
+	if (!snapshot.hasData) {
+		return Text("Aucune information trouvées");
+	}
+
+	List<dynamic> userRef = [];
+	snapshot.!data.docs.forEach( (element) {
+		userRef.add(element);
+	} );
+	return ListView.builder(
+		itemCount: userRef.length,
+		itemBuilder: (context, index){
+			final event = userRef[index];
+		}
+	)
+
+}
+)
+)

@@ -1,0 +1,29 @@
+ .loader-box {
+    height: 25px !important;
+}
+
+.loader-box [class*="loader-"] {
+    width: 25px !important;
+    height: 25px !important;
+}
+
+.border-radius-25 {
+    border-radius: 25px !important;
+}
+
+.fs-title{
+    /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; */
+    font-size: 18px !important;
+    font-weight: 700 !important;
+}
+
+.bg-grey{
+    background-color: #d8d7d796;
+}
+
+/* Media query pour les appareils sm (small) */
+@media (max-width: 576px) {
+    .barner-sm {
+        width: 370px;
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978451974845",
+    "project_id": "flutter-enicka-user-forms",
+    "storage_bucket": "flutter-enicka-user-forms.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978451974845:android:7d4f549daf4fb0adf085d4",
+        "android_client_info": {
+          "package_name": "com.example.enika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOaJAekeImGiMb55wmnMNiSqf0DsjzocQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
